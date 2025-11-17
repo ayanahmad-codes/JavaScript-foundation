@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variables</title>
+</head>
+<body>
+    <script>
+      let welcomemessage =  'Hello friends!';
+      console.log(welcomemessage)
+
+    //   full name = "shakil hasan" || variable not supported spaces they will give error
+
+    // fullname = "ayan ahmad";
+    // fullname$ = "ayan ahmad";
+    // fullname_ = "ayan ahmad";
+    // %fullname = "ayan ahmad";
+    
+    // _fullname = "ayan ahmad";
+    // fullname454 = "ayan ahmad";
+    // 545fullname = "ayan ahmad"; //we can not write digits first in variables and special symbol except $ dollar
+        
+    // var global scope variable hai
+    // var name = "ayan";// var me same variable me alag alag value store mtlb re-declare kar sakte hai & updated or yeh sahi tarika nhi hai
+    // var name = "aanana";
+    // var name = "sahil"; // yeh hai re-declared
+    // var name = "sa";
+    // var name = "s";
+    // var name = "il";
+    // var name = "sl";
+
+    // console.log(name);
+
+    // let age = 30; // let block scope variable hai
+
+    // let age = 45; let varibel se same varibal me same value store nhi kr skte h mtlb re-declare nhi hoga lakin update kr sakte hai \\ niche updated value dekho
+
+    // age = 33;
+    // age = 44; // yeh updated value hai
+    // console.log(age)
+
+
+    // const num = 20;  //let or const block scope variable hai//Uncaught TypeError: Assignment to constant variable. const me variable ko re-declared or update v nhi kr sakte hai
+
+    // num = 33;
+    // console.log(num)
+
+
+    // { code } // curly blocks kehte hai or yeh hua 1 block
+
+
+    // {
+    //   let a = 10;
+
+
+    //   // yeh hua 1 block
+
+    // //   let a = 13; same varible blocks me define nhi kr sakte hai
+    //   console.log(a)
+    // }
+
+    // {
+    //     let a = 10; // yeh dusra second block different blocks me same varable store kr sakte hai
+    //     console.log(a)
+    // }
+
+   let num = 234n;
+   console.log(typeof(num)) // Bigint output milega or bigint ke last me hamesha n hoga
+
+   let x = null;
+   console.log(x)
+
+// objects
+   const student = {
+
+    fullName : "Rahul aran",
+    age: 20,
+    cgpa: 8.9,
+    isPass: true,
+
+    
+   };
+
+   student["fullName"] = "Ayan ahmad";
+   student["age"] = student["age"] + 5;
+
+   // key and values like dictionary of python
+
+   console.log(typeof(student));
+   console.log(student["fullName"]);
+   console.log(student["age"]);
+   console.log(student.age);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     
+
+
+
+
+      
+
+    </script>
+</body>
+</html>
